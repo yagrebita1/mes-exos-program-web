@@ -1,0 +1,76 @@
+/* Règles de base : dimensions prévisibles, page lisible sur mobile. */
+* { box-sizing: border-box; }
+
+body {
+    margin: 0;
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 20px;
+    font-family: Arial, sans-serif;
+    background-color: #f1f5f9;
+    color: #172033;
+}
+
+main {
+    width: min(100%, 520px);
+    text-align: center;
+}
+
+button {
+    font: inherit;
+    padding: 10px 16px;
+    border: 0;
+    border-radius: 8px;
+    background-color: #2455a6;
+    color: white;
+    cursor: pointer;
+}
+
+button:focus-visible, input:focus-visible {
+    outline: 3px solid #e58b16;
+    outline-offset: 3px;
+}
+
+button:disabled {
+    cursor: not-allowed;
+    opacity: 0.65;
+}
+
+form {
+    max-width: 400px;
+    margin: 0 auto;
+    padding: 24px;
+    background-color: white;
+    border-radius: 12px;
+    text-align: left;
+    box-shadow: 0 8px 24px #17203318;
+    display: flex;
+    flex-direction: column;
+    gap: 6px;
+}
+
+form label { font-weight: bold; }
+
+form input {
+    border: 2px solid #cbd5e1;
+    padding: 10px;
+    border-radius: 6px;
+    width: 100%;
+    font: inherit;
+}
+
+form input.valide { border-color: #15803d; }
+form input.invalide { border-color: #b91c1c; }
+
+.erreur {
+    color: #b91c1c;
+    font-size: 0.8em;
+    min-height: 1.2em;
+    margin-bottom: 8px;
+}
+
+form button { margin-top: 5px; }
+#afficher-mot-de-passe { background-color: #475569; }
+#bienvenue { color: #15803d; font-weight: bold; }

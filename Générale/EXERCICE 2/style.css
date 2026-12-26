@@ -1,0 +1,70 @@
+/* Règles de base : dimensions prévisibles, page lisible sur mobile. */
+* { box-sizing: border-box; }
+
+body {
+    margin: 0;
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 20px;
+    font-family: Arial, sans-serif;
+    background-color: #f1f5f9;
+    color: #172033;
+}
+
+main {
+    width: min(100%, 520px);
+    text-align: center;
+}
+
+button {
+    font: inherit;
+    padding: 10px 16px;
+    border: 0;
+    border-radius: 8px;
+    background-color: #2455a6;
+    color: white;
+    cursor: pointer;
+}
+
+button:focus-visible, input:focus-visible {
+    outline: 3px solid #e58b16;
+    outline-offset: 3px;
+}
+
+button:disabled {
+    cursor: not-allowed;
+    opacity: 0.65;
+}
+
+.compteur {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 16px;
+}
+
+#valeur { font-size: 4rem; font-weight: bold; }
+
+.positif { color: #15803d; }
+.negatif { color: #b91c1c; }
+.nul { color: #64748b; }
+
+.actions {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 8px;
+}
+
+#pas {
+    width: 80px;
+    padding: 8px;
+    font: inherit;
+}
+
+#message {
+    color: #b91c1c;
+    min-height: 1.5em;
+}

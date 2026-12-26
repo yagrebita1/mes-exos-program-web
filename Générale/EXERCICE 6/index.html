@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Quiz interactif</title>
+    <!-- Le CSS définit l'apparence ; defer attend la construction du DOM. -->
+    <link rel="stylesheet" href="style.css">
+    <script src="script.js" defer></script>
+</head>
+<body>
+<main class="carte">
+        <h1>Quiz programmation web</h1>
+        <div id="progression" class="progression" role="progressbar" aria-label="Questions traitées"
+             aria-valuemin="0" aria-valuemax="5" aria-valuenow="0">
+            <div id="barre"></div>
+        </div>
+        <p id="numero"></p>
+        <p id="temps" aria-live="off"></p>
+        <h2 id="question"></h2>
+        <div id="reponses"></div>
+        <p id="retour" role="status"></p>
+        <button id="suivante" type="button" disabled>Question suivante</button>
+        <p id="score"></p>
+        <button id="rejouer" type="button" hidden>Rejouer</button>
+    </main>
+</body>
+</html>

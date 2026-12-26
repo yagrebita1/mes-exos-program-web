@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Compteur interactif</title>
+    <!-- Le CSS définit l'apparence ; defer attend la construction du DOM. -->
+    <link rel="stylesheet" href="style.css">
+    <script src="script.js" defer></script>
+</head>
+<body>
+<main class="compteur">
+        <h1>Compteur interactif</h1>
+        <span id="valeur" class="nul" aria-live="polite">0</span>
+        <div class="actions">
+            <button id="btn-moins" type="button">−1</button>
+            <button id="btn-reset" type="button">Réinitialiser</button>
+            <button id="btn-plus" type="button">+1</button>
+        </div>
+        <label for="pas">Pas (de 1 à 10)</label>
+        <input id="pas" type="number" min="1" max="10" step="1" value="1">
+        <p id="message" role="status"></p>
+    </main>
+</body>
+</html>

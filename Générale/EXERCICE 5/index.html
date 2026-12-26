@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Horloge numérique et chronomètre</title>
+    <!-- Le CSS définit l'apparence ; defer attend la construction du DOM. -->
+    <link rel="stylesheet" href="style.css">
+    <script src="script.js" defer></script>
+</head>
+<body>
+<main>
+        <section>
+            <h1>Horloge numérique</h1>
+            <p id="date"></p>
+            <div id="horloge" class="affichage" role="timer">00:00:00</div>
+        </section>
+        <section>
+            <h2>Chronomètre</h2>
+            <div id="chrono" class="affichage" role="timer">00:00:00</div>
+            <div class="actions">
+                <button id="demarrer" type="button">Démarrer</button>
+                <button id="pause" type="button">Pause</button>
+                <button id="reset" type="button">Remise à zéro</button>
+            </div>
+        </section>
+    </main>
+</body>
+</html>

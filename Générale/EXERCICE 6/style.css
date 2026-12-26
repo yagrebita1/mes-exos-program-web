@@ -1,0 +1,81 @@
+/* Règles de base : dimensions prévisibles, page lisible sur mobile. */
+* { box-sizing: border-box; }
+
+body {
+    margin: 0;
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 20px;
+    font-family: Arial, sans-serif;
+    background-color: #f1f5f9;
+    color: #172033;
+}
+
+main {
+    width: min(100%, 520px);
+    text-align: center;
+}
+
+button {
+    font: inherit;
+    padding: 10px 16px;
+    border: 0;
+    border-radius: 8px;
+    background-color: #2455a6;
+    color: white;
+    cursor: pointer;
+}
+
+button:focus-visible, input:focus-visible {
+    outline: 3px solid #e58b16;
+    outline-offset: 3px;
+}
+
+button:disabled {
+    cursor: not-allowed;
+    opacity: 0.65;
+}
+
+.carte {
+    background-color: white;
+    padding: 24px;
+    border-radius: 16px;
+    box-shadow: 0 8px 28px #17203320;
+}
+
+.progression {
+    background-color: #e2e8f0;
+    height: 12px;
+    border-radius: 10px;
+    overflow: hidden;
+}
+
+#barre {
+    width: 0%;
+    height: 100%;
+    background-color: #2455a6;
+    transition: width 0.25s;
+}
+
+#reponses {
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+    margin-bottom: 16px;
+}
+
+#reponses button {
+    width: 100%;
+    text-align: left;
+    background-color: #e2e8f0;
+    color: #172033;
+}
+
+#reponses button:hover:not(:disabled) { background-color: #c6d9f5; }
+#reponses button.correct { background-color: #15803d; color: white; opacity: 1; }
+#reponses button.incorrect { background-color: #b91c1c; color: white; opacity: 1; }
+#temps { font-weight: bold; color: #92400e; }
+#retour { min-height: 1.4em; }
+#score { font-weight: bold; }

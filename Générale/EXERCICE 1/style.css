@@ -1,0 +1,55 @@
+/* Règles de base : dimensions prévisibles, page lisible sur mobile. */
+* { box-sizing: border-box; }
+
+body {
+    margin: 0;
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 20px;
+    font-family: Arial, sans-serif;
+    background-color: #f1f5f9;
+    color: #172033;
+}
+
+main {
+    width: min(100%, 520px);
+    text-align: center;
+}
+
+button {
+    font: inherit;
+    padding: 10px 16px;
+    border: 0;
+    border-radius: 8px;
+    background-color: #2455a6;
+    color: white;
+    cursor: pointer;
+}
+
+button:focus-visible, input:focus-visible {
+    outline: 3px solid #e58b16;
+    outline-offset: 3px;
+}
+
+button:disabled {
+    cursor: not-allowed;
+    opacity: 0.65;
+}
+
+/* La transition rend le changement de thème progressif. */
+body {
+    transition: background-color 0.4s, color 0.4s;
+}
+
+/* Cette classe est ajoutée ou retirée du body par JavaScript. */
+body.sombre {
+    background-color: #1E1E2E;
+    color: #f8fafc;
+}
+
+body.sombre button {
+    background-color: #b8d1ff;
+    color: #14254a;
+}

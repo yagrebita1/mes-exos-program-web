@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Formulaire d'inscription avec validation</title>
+    <!-- Le CSS définit l'apparence ; defer attend la construction du DOM. -->
+    <link rel="stylesheet" href="style.css">
+    <script src="script.js" defer></script>
+</head>
+<body>
+<main>
+        <h1>Inscription</h1>
+        <form id="inscription" novalidate>
+            <label for="nom">Nom</label>
+            <input id="nom" name="nom" type="text" autocomplete="name" aria-describedby="erreur-nom">
+            <small id="erreur-nom" class="erreur"></small>
+
+            <label for="email">Email</label>
+            <input id="email" name="email" type="email" autocomplete="email" aria-describedby="erreur-email">
+            <small id="erreur-email" class="erreur"></small>
+
+            <label for="mot-de-passe">Mot de passe</label>
+            <input id="mot-de-passe" type="password" autocomplete="new-password" aria-describedby="erreur-mot-de-passe">
+            <small id="erreur-mot-de-passe" class="erreur"></small>
+
+            <label for="confirmation">Confirmer le mot de passe</label>
+            <input id="confirmation" type="password" autocomplete="new-password" aria-describedby="erreur-confirmation">
+            <small id="erreur-confirmation" class="erreur"></small>
+
+            <button id="afficher-mot-de-passe" type="button">Afficher les mots de passe</button>
+            <button type="submit">S'inscrire</button>
+        </form>
+        <p id="bienvenue" role="status"></p>
+    </main>
+</body>
+</html>

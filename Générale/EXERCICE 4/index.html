@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Liste de tâches (To-do list)</title>
+    <!-- Le CSS définit l'apparence ; defer attend la construction du DOM. -->
+    <link rel="stylesheet" href="style.css">
+    <script src="script.js" defer></script>
+</head>
+<body>
+<main>
+        <h1>Liste de tâches</h1>
+        <form id="formulaire-tache">
+            <label for="nouvelle-tache">Nouvelle tâche</label>
+            <div class="saisie">
+                <input id="nouvelle-tache" type="text" placeholder="Ex. Réviser JavaScript">
+                <button type="submit">Ajouter</button>
+            </div>
+        </form>
+        <p id="message" role="status"></p>
+        <ul id="liste"></ul>
+        <p id="restantes" aria-live="polite">0 tâche restante</p>
+        <button id="supprimer-terminees" type="button">Supprimer les tâches terminées</button>
+    </main>
+</body>
+</html>
